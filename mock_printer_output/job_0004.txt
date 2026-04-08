@@ -1,0 +1,179 @@
+JOB 0004
+Timestamp: 2026-03-25T13:22:49.902Z
+Bytes: 602
+
+=== ESC/POS EVENTS ===
+init @ byte 0
+absolute_position=0 @ byte 2
+align=center @ byte 6
+bold=true @ byte 9
+size width=2 height=2 @ byte 12
+fs_command=0x2e @ byte 15
+line_feed @ byte 35
+absolute_position=0 @ byte 36
+size width=1 height=1 @ byte 40
+fs_command=0x2e @ byte 43
+line_feed @ byte 51
+absolute_position=0 @ byte 52
+bold=false @ byte 56
+fs_command=0x2e @ byte 59
+line_feed @ byte 78
+absolute_position=0 @ byte 79
+fs_command=0x2e @ byte 83
+line_feed @ byte 101
+absolute_position=0 @ byte 102
+align=left @ byte 106
+fs_command=0x2e @ byte 109
+line_feed @ byte 159
+absolute_position=0 @ byte 160
+bold=true @ byte 164
+fs_command=0x2e @ byte 167
+line_feed @ byte 191
+absolute_position=0 @ byte 192
+bold=false @ byte 196
+font=B @ byte 199
+fs_command=0x2e @ byte 202
+absolute_position=525 @ byte 216
+align=right @ byte 220
+fs_command=0x2e @ byte 223
+line_feed @ byte 230
+absolute_position=0 @ byte 231
+align=left @ byte 235
+bold=true @ byte 238
+fs_command=0x2e @ byte 241
+absolute_position=525 @ byte 253
+align=right @ byte 257
+fs_command=0x2e @ byte 260
+line_feed @ byte 267
+absolute_position=0 @ byte 268
+align=left @ byte 272
+fs_command=0x2e @ byte 275
+line_feed @ byte 302
+absolute_position=0 @ byte 303
+bold=false @ byte 307
+fs_command=0x2e @ byte 310
+absolute_position=525 @ byte 324
+align=right @ byte 328
+fs_command=0x2e @ byte 331
+line_feed @ byte 338
+absolute_position=0 @ byte 339
+align=left @ byte 343
+bold=true @ byte 346
+fs_command=0x2e @ byte 349
+line_feed @ byte 363
+absolute_position=0 @ byte 364
+bold=false @ byte 368
+fs_command=0x2e @ byte 371
+absolute_position=534 @ byte 382
+align=right @ byte 386
+fs_command=0x2e @ byte 389
+line_feed @ byte 395
+absolute_position=0 @ byte 396
+align=left @ byte 400
+fs_command=0x2e @ byte 403
+line_feed @ byte 418
+absolute_position=0 @ byte 419
+bold=true @ byte 423
+fs_command=0x2e @ byte 426
+absolute_position=525 @ byte 438
+align=right @ byte 442
+fs_command=0x2e @ byte 445
+line_feed @ byte 452
+absolute_position=0 @ byte 453
+align=left @ byte 457
+bold=false @ byte 460
+fs_command=0x2e @ byte 463
+line_feed @ byte 529
+absolute_position=0 @ byte 530
+fs_command=0x2e @ byte 534
+absolute_position=525 @ byte 544
+align=right @ byte 548
+fs_command=0x2e @ byte 551
+line_feed @ byte 558
+absolute_position=0 @ byte 559
+align=left @ byte 563
+bold=true @ byte 566
+fs_command=0x2e @ byte 569
+absolute_position=525 @ byte 576
+align=right @ byte 580
+fs_command=0x2e @ byte 583
+line_feed @ byte 590
+feed_lines=2 @ byte 591
+line_feed @ byte 594
+line_feed @ byte 595
+line_feed @ byte 596
+line_feed @ byte 597
+line_feed @ byte 598
+cut mode=48 @ byte 599
+
+=== PRINTABLE TEXT PREVIEW ===
+Cliente Demo Totem
+PEDIDO
+Codigo: PD-000002
+25/03/2026 13:22
+------------------------------------------------
+1x Brócolis Com Queijo
+ (14,00 x 1)                                               14,00
+Total item                                                 14,00
+1x Brócolis Com Requeijão
+ (14,00 x 1)                                               14,00
+- adicionais
+ 1x Bacon                                                   6,00
+   (1 x 6,00)
+Total item                                                 20,00
+----------------------------------------------------------------
+Subtotal                                                   34,00
+TOTAL                                                      34,00
+
+[CUT]
+
+=== CONSOLE RECEIPT PREVIEW ===
++----------------------------------------+
+|         PREVIEW FORMATADO              |
++----------------------------------------+
+|   Cliente Demo Totem                   |
+| # PEDIDO                               |
+| - Codigo: PD-000002                    |
+| @ 25/03/2026 13:22                     |
+| - ------------------------------------ |
+| - 1x Brócolis Com Queijo               |
+| -  (14,00 x 1)                         |
+| * Total item                           |
+| - 1x Brócolis Com Requeijão            |
+| -  (14,00 x 1)                         |
+|   - adicionais                         |
+| -  1x Bacon                            |
+| -    (1 x 6,00)                        |
+| * Total item                           |
+| - ------------------------------------ |
+| = Subtotal                             |
+| * TOTAL                                |
+|                                        |
+|                                        |
+| [CUT]                                  |
++----------------------------------------+
+
+=== CLEAN TEXT PREVIEW ===
+Cliente Demo Totem
+PEDIDO
+Codigo: PD-000002
+25/03/2026 13:22
+------------------------------------------------
+1x Brócolis Com Queijo
+ (14,00 x 1)                                               14,00
+Total item                                                 14,00
+1x Brócolis Com Requeijão
+ (14,00 x 1)                                               14,00
+- adicionais
+ 1x Bacon                                                   6,00
+   (1 x 6,00)
+Total item                                                 20,00
+----------------------------------------------------------------
+Subtotal                                                   34,00
+TOTAL                                                      34,00
+
+[CUT]
+
+
+=== HEX DUMP ===
+1b 40 1b 24 00 00 1b 61 31 1b 45 01 1d 21 11 1c 2e 43 6c 69 65 6e 74 65 20 44 65 6d 6f 20 54 6f 74 65 6d 0a 1b 24 00 00 1d 21 00 1c 2e 50 45 44 49 44 4f 0a 1b 24 00 00 1b 45 00 1c 2e 43 6f 64 69 67 6f 3a 20 50 44 2d 30 30 30 30 30 32 0a 1b 24 00 00 1c 2e 32 35 2f 30 33 2f 32 30 32 36 20 31 33 3a 32 32 0a 1b 24 00 00 1b 61 30 1c 2e 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 0a 1b 24 00 00 1b 45 01 1c 2e 31 78 20 42 72 f3 63 6f 6c 69 73 20 43 6f 6d 20 51 75 65 69 6a 6f 0a 1b 24 00 00 1b 45 00 1b 4d 01 1c 2e 20 28 31 34 2c 30 30 20 78 20 31 29 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 01 1c 2e 54 6f 74 61 6c 20 69 74 65 6d 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1c 2e 31 78 20 42 72 f3 63 6f 6c 69 73 20 43 6f 6d 20 52 65 71 75 65 69 6a e3 6f 0a 1b 24 00 00 1b 45 00 1c 2e 20 28 31 34 2c 30 30 20 78 20 31 29 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 01 1c 2e 2d 20 61 64 69 63 69 6f 6e 61 69 73 0a 1b 24 00 00 1b 45 00 1c 2e 20 31 78 20 42 61 63 6f 6e 1b 24 16 02 1b 61 32 1c 2e 36 2c 30 30 0a 1b 24 00 00 1b 61 30 1c 2e 20 20 20 28 31 20 78 20 36 2c 30 30 29 0a 1b 24 00 00 1b 45 01 1c 2e 54 6f 74 61 6c 20 69 74 65 6d 1b 24 0d 02 1b 61 32 1c 2e 32 30 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 00 1c 2e 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 0a 1b 24 00 00 1c 2e 53 75 62 74 6f 74 61 6c 1b 24 0d 02 1b 61 32 1c 2e 33 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 01 1c 2e 54 4f 54 41 4c 1b 24 0d 02 1b 61 32 1c 2e 33 34 2c 30 30 0a 1b 64 02 0a 0a 0a 0a 0a 1d 56 30

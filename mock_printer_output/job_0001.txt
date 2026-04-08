@@ -1,0 +1,139 @@
+JOB 0001
+Timestamp: 2026-04-05T00:32:01.705Z
+Bytes: 471
+
+=== ESC/POS EVENTS ===
+init @ byte 0
+absolute_position=0 @ byte 2
+align=center @ byte 6
+bold=true @ byte 9
+size width=2 height=2 @ byte 12
+fs_command=0x2e @ byte 15
+line_feed @ byte 35
+absolute_position=0 @ byte 36
+size width=1 height=1 @ byte 40
+fs_command=0x2e @ byte 43
+line_feed @ byte 51
+absolute_position=0 @ byte 52
+bold=false @ byte 56
+fs_command=0x2e @ byte 59
+line_feed @ byte 78
+absolute_position=0 @ byte 79
+fs_command=0x2e @ byte 83
+line_feed @ byte 101
+absolute_position=0 @ byte 102
+align=left @ byte 106
+fs_command=0x2e @ byte 109
+line_feed @ byte 124
+absolute_position=0 @ byte 125
+fs_command=0x2e @ byte 129
+line_feed @ byte 155
+absolute_position=0 @ byte 156
+fs_command=0x2e @ byte 160
+line_feed @ byte 210
+absolute_position=0 @ byte 211
+bold=true @ byte 215
+fs_command=0x2e @ byte 218
+line_feed @ byte 245
+absolute_position=0 @ byte 246
+bold=false @ byte 250
+font=B @ byte 253
+fs_command=0x2e @ byte 256
+absolute_position=525 @ byte 270
+align=right @ byte 274
+fs_command=0x2e @ byte 277
+line_feed @ byte 284
+absolute_position=0 @ byte 285
+align=left @ byte 289
+bold=true @ byte 292
+fs_command=0x2e @ byte 295
+absolute_position=525 @ byte 307
+align=right @ byte 311
+fs_command=0x2e @ byte 314
+line_feed @ byte 321
+absolute_position=0 @ byte 322
+align=left @ byte 326
+bold=false @ byte 329
+fs_command=0x2e @ byte 332
+line_feed @ byte 398
+absolute_position=0 @ byte 399
+fs_command=0x2e @ byte 403
+absolute_position=525 @ byte 413
+align=right @ byte 417
+fs_command=0x2e @ byte 420
+line_feed @ byte 427
+absolute_position=0 @ byte 428
+align=left @ byte 432
+bold=true @ byte 435
+fs_command=0x2e @ byte 438
+absolute_position=525 @ byte 445
+align=right @ byte 449
+fs_command=0x2e @ byte 452
+line_feed @ byte 459
+feed_lines=2 @ byte 460
+line_feed @ byte 463
+line_feed @ byte 464
+line_feed @ byte 465
+line_feed @ byte 466
+line_feed @ byte 467
+cut mode=48 @ byte 468
+
+=== PRINTABLE TEXT PREVIEW ===
+Cliente Demo Totem
+PEDIDO
+Codigo: PD-000001
+05/04/2026 00:31
+Cliente: joao
+Telefone: (11) 4585-4578
+------------------------------------------------
+1x Brócolis Com Requeijão
+ (14,00 x 1)                                               14,00
+Total item                                                 14,00
+----------------------------------------------------------------
+Subtotal                                                   14,00
+TOTAL                                                      14,00
+
+[CUT]
+
+=== CONSOLE RECEIPT PREVIEW ===
++----------------------------------------+
+|         PREVIEW FORMATADO              |
++----------------------------------------+
+|   Cliente Demo Totem                   |
+| # PEDIDO                               |
+| - Codigo: PD-000001                    |
+| @ 05/04/2026 00:31                     |
+|   Cliente: joao                        |
+| - Telefone: (11) 4585-4578             |
+| - ------------------------------------ |
+| - 1x Brócolis Com Requeijão            |
+| -  (14,00 x 1)                         |
+| * Total item                           |
+| - ------------------------------------ |
+| = Subtotal                             |
+| * TOTAL                                |
+|                                        |
+|                                        |
+| [CUT]                                  |
++----------------------------------------+
+
+=== CLEAN TEXT PREVIEW ===
+Cliente Demo Totem
+PEDIDO
+Codigo: PD-000001
+05/04/2026 00:31
+Cliente: joao
+Telefone: (11) 4585-4578
+------------------------------------------------
+1x Brócolis Com Requeijão
+ (14,00 x 1)                                               14,00
+Total item                                                 14,00
+----------------------------------------------------------------
+Subtotal                                                   14,00
+TOTAL                                                      14,00
+
+[CUT]
+
+
+=== HEX DUMP ===
+1b 40 1b 24 00 00 1b 61 31 1b 45 01 1d 21 11 1c 2e 43 6c 69 65 6e 74 65 20 44 65 6d 6f 20 54 6f 74 65 6d 0a 1b 24 00 00 1d 21 00 1c 2e 50 45 44 49 44 4f 0a 1b 24 00 00 1b 45 00 1c 2e 43 6f 64 69 67 6f 3a 20 50 44 2d 30 30 30 30 30 31 0a 1b 24 00 00 1c 2e 30 35 2f 30 34 2f 32 30 32 36 20 30 30 3a 33 31 0a 1b 24 00 00 1b 61 30 1c 2e 43 6c 69 65 6e 74 65 3a 20 6a 6f 61 6f 0a 1b 24 00 00 1c 2e 54 65 6c 65 66 6f 6e 65 3a 20 28 31 31 29 20 34 35 38 35 2d 34 35 37 38 0a 1b 24 00 00 1c 2e 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 0a 1b 24 00 00 1b 45 01 1c 2e 31 78 20 42 72 f3 63 6f 6c 69 73 20 43 6f 6d 20 52 65 71 75 65 69 6a e3 6f 0a 1b 24 00 00 1b 45 00 1b 4d 01 1c 2e 20 28 31 34 2c 30 30 20 78 20 31 29 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 01 1c 2e 54 6f 74 61 6c 20 69 74 65 6d 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 00 1c 2e 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 2d 0a 1b 24 00 00 1c 2e 53 75 62 74 6f 74 61 6c 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 24 00 00 1b 61 30 1b 45 01 1c 2e 54 4f 54 41 4c 1b 24 0d 02 1b 61 32 1c 2e 31 34 2c 30 30 0a 1b 64 02 0a 0a 0a 0a 0a 1d 56 30

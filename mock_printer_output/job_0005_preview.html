@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Preview Recibo 0005</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #ececec;
+      margin: 0;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      color: #111;
+    }
+
+    .page {
+      max-width: 460px;
+      margin: 0 auto;
+    }
+
+    .title {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 12px;
+    }
+
+    .receipt-shell {
+      background: #dcdcdc;
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    .receipt {
+      background: #fff;
+      color: #111;
+      border: 1px solid #d7d7d7;
+      border-radius: 6px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 18px 14px 24px;
+      font-family: "Courier New", Courier, monospace;
+      white-space: normal;
+      overflow-x: auto;
+      position: relative;
+    }
+
+    .receipt::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -12px;
+      height: 12px;
+      background:
+        linear-gradient(-45deg, transparent 8px, #fff 0) 0 0/16px 16px,
+        linear-gradient(45deg, transparent 8px, #fff 0) 8px 0/16px 16px;
+    }
+
+    .line {
+      min-height: 1.25em;
+      margin: 0;
+      white-space: pre;
+    }
+
+    .line.blank {
+      min-height: 1em;
+    }
+
+    .line.order {
+      font-weight: 700;
+      margin: 6px 0;
+    }
+
+    .line.datetime {
+      color: #444;
+      margin-bottom: 4px;
+    }
+
+    .line.subtotal {
+      font-weight: 700;
+      margin-top: 8px;
+    }
+
+    .line.total {
+      font-weight: 700;
+      font-size: 16px;
+      margin-top: 4px;
+    }
+
+    .line.footer {
+      margin-top: 10px;
+      color: #444;
+    }
+
+    .line.separator {
+      color: #666;
+    }
+
+    .cut-line {
+      margin: 10px 0;
+      padding-top: 8px;
+      border-top: 1px dashed #999;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      color: #666;
+      white-space: normal;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .legend {
+      margin-top: 14px;
+      font-size: 12px;
+      color: #666;
+      font-family: Arial, sans-serif;
+    }
+
+    .legend code {
+      background: #f5f5f5;
+      border: 1px solid #e2e2e2;
+      border-radius: 4px;
+      padding: 1px 4px;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="title">Preview renderizado do job 0005</div>
+
+    <div class="receipt-shell">
+      <div class="receipt">
+<div class="line" style="text-align:center;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:17px;transform:scaleX(2) scaleY(2);transform-origin:left top;display:inline-block;white-space:pre">Cliente Demo Totem</span></div>
+<div class="line order" style="text-align:center;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:14px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">PEDIDO</span></div>
+<div class="line item" style="text-align:center;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:14px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">Codigo: PD-000001</span></div>
+<div class="line datetime" style="text-align:center;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:14px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">25/03/2026 14:33</span></div>
+<div class="line separator" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:14px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">------------------------------------------------</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:14px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">1x Brócolis Com Queijo</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre"> (14,00 x 1)</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                               14,00</span></div>
+<div class="line" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">- adicionais</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre"> 1x Bacon</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                   6,00</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">   (1 x 6,00)</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre"> 1x Milho</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                   4,00</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">   (1 x 4,00)</span></div>
+<div class="line total" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">Total item</span><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                 24,00</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">1x N01 Carne</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre"> (26,00 x 1)</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                               26,00</span></div>
+<div class="line" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">- adicionais</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre"> 1x Ovo</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                     4,00</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">   (1 x 4,00)</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre"> 1x Azeitona</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                4,00</span></div>
+<div class="line item" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">   (1 x 4,00)</span></div>
+<div class="line total" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">Total item</span><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                 34,00</span></div>
+<div class="line separator" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">----------------------------------------------------------------</span></div>
+<div class="line subtotal" style="text-align:left;"><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">Subtotal</span><span class="seg" style="font-weight:400;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                   58,00</span></div>
+<div class="line total" style="text-align:left;"><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">TOTAL</span><span class="seg" style="font-weight:700;text-decoration:none;font-size:13px;transform:scaleX(1) scaleY(1);transform-origin:left top;display:inline-block;white-space:pre">                                                      58,00</span></div>
+<div class="line blank" style="text-align:right;">&nbsp;</div>
+<div class="cut-line">corte</div>
+      </div>
+    </div>
+
+    <div class="legend">
+      Emulador visual ESC/POS: interpreta <code>align</code>, <code>bold</code>,
+      <code>font mode</code>, <code>size</code>, <code>absolute position</code> e <code>cut</code>.
+    </div>
+  </div>
+</body>
+</html>
